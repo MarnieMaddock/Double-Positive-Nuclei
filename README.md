@@ -1,5 +1,7 @@
 # Double Positive Nuclei Automated Analysis
 
+[![DOI](https://zenodo.org/badge/github/898201097.svg)](https://doi.org/10.5281/zenodo.25820783)
+
 This is an open-source, FIJI macro that automatically counts cells that have co-localisation of a specific target within the nuclei.
 
 ## How It Works
@@ -40,3 +42,7 @@ If you encounter any issues or have suggestions, feel free to:
 Double-Positive-Nuclei project is licensed under the MIT License. See [LICENSE](https://github.com/MarnieMaddock/ProntoPCR/blob/main/LICENSE) for details.
 
 ---- 
+
+## Citation
+
+Zenodo: https://doi.org/10.5281/zenodo.25820783
